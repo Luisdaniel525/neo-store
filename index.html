@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Neo Store — Tecnología útil + diseño funcional</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <div class="topbar-track">
+      <span>Novedades online</span>
+      <span>Accesorios para iPhone 17</span>
+      <span>Envíos a todo México</span>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="wrap header-row">
+      <a class="logo-word" href="#home">NEO STORE</a>
+
+      <form class="search" onsubmit="return false;">
+        <input id="q" type="search" placeholder="Encuentra los mejores accesorios" />
+        <button aria-label="Buscar">🔍</button>
+        <div class="search-suggest" id="searchSuggest" aria-live="polite"></div>
+      </form>
+
+      <nav class="quick">
+        <a href="#tiendas" class="link">Tiendas</a>
+        <a href="#magsafe" class="link">MagSafe</a>
+        <button class="icon-btn cart-toggle" aria-label="Carrito">
+          🛒 <span id="cartCount" class="cart-count">0</span>
+        </button>
+        <button class="icon-btn" id="wishBtn" aria-label="Wishlist">♡ <span id="wishCount" class="cart-count">0</span></button>
+      </nav>
+    </div>
+
+    <!-- NAV -->
+    <div class="nav">
+      <div class="wrap nav-row">
+        <a class="nav-item" href="#ofertas"><span>⭐</span> Ofertas</a>
+        <a class="nav-item" href="#fundas"><span>📱</span> Fundas & Micas</a>
+        <a class="nav-item" href="#audio"><span>🎧</span> Audífonos y Bocinas</a>
+        <a class="nav-item" href="#carga"><span>⚡</span> Carga</a>
+        <a class="nav-item" href="#watch"><span>⌚</span> Smartwatches</a>
+        <a class="nav-item" href="#cel"><span>☎️</span> Celulares</a>
+        <a class="nav-item" href="#bolsas"><span>👜</span> Bolsas</a>
+        <a class="nav-item" href="#accesorios"><span>🧩</span> Accesorios</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SLIDER (al principio) -->
+  <section class="hero-slider" id="home">
+    <div class="wrap">
+      <div class="slides" id="heroSlides">
+        <article class="slide on" style="--bg:url('[picsum.photos](https://picsum.photos/seed/neo-hero1/1600/700)')">
+          <div class="copy">
+            <h1>Protege tu cel</h1>
+            <p>Fundas y micas premium en tonos pastel.</p>
+            <a class="btn" href="#categorias">Comprar ahora</a>
+          </div>
+        </article>
+        <article class="slide" style="--bg:url('[picsum.photos](https://picsum.photos/seed/neo-hero2/1600/700)')">
+          <div class="copy">
+            <h1>Audio con estilo</h1>
+            <p>Bocinas y audífonos con luz RGB.</p>
+            <a class="btn" href="#novedades">Ver audio</a>
+          </div>
+        </article>
+        <article class="slide" style="--bg:url('[picsum.photos](https://picsum.photos/seed/neo-hero3/1600/700)')">
+          <div class="copy">
+            <h1>Carga rápida 100W</h1>
+            <p>Powerbanks y cargadores GaN.</p>
+            <a class="btn" href="#top">Ver cargadores</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="hero-controls">
+        <button class="icon-btn" id="heroPrev" aria-label="Anterior">‹</button>
+        <div class="dots" id="heroDots"></div>
+        <button class="icon-btn" id="heroNext" aria-label="Siguiente">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFICIOS -->
+  <section class="benefits">
+    <div class="wrap ben-row">
+      <div class="ben"><span>🚚</span> Envíos 24–72h</div>
+      <div class="ben"><span>🔄</span> 30 días devolución</div>
+      <div class="ben"><span>🛡️</span> Garantía 12 meses</div>
+      <div class="ben"><span>💳</span> MSI y OXXO</div>
+    </div>
+  </section>
+
+  <!-- CATEGORÍAS -->
+  <section id="categorias" class="wrap section">
+    <h2>Categorías</h2>
+    <div class="cat-grid">
+      <a class="cat" href="#fundas"><div class="img i1"></div><span>Fundas</span></a>
+      <a class="cat" href="#fundas"><div class="img i2"></div><span>Micas</span></a>
+      <a class="cat" href="#carga"><div class="img i3"></div><span>Cables & Carga</span></a>
+      <a class="cat" href="#audio"><div class="img i4"></div><span>Audífonos</span></a>
+      <a class="cat" href="#watch"><div class="img i5"></div><span>Smartwatch</span></a>
+      <a class="cat" href="#accesorios"><div class="img i6"></div><span>Accesorios</span></a>
+    </div>
+  </section>
+
+  <!-- NOVEDADES (slider horizontal de cards) -->
+  <section id="novedades" class="wrap section">
+    <div class="section-head">
+      <h2>Novedades</h2>
+      <div class="arrows">
+        <button class="icon-btn" data-scroll="#sliderNew" data-dir="-1">‹</button>
+        <button class="icon-btn" data-scroll="#sliderNew" data-dir="1">›</button>
+      </div>
+    </div>
+    <div class="slider" id="sliderNew">
+      <article class="card" data-sku="PBK-AUKEY-100W-20K" data-name="Powerbank Aukey 20000mAh 100W" data-price="1799" data-img="[picsum.photos](https://picsum.photos/seed/aukey100w-1/640/480)">
+        <button class="card-wish" aria-label="Añadir a favoritos">♡</button>
+        <button class="card-compare" aria-label="Comparar">⇄</button>
+        <a class="thumb link-to" href="product-powerbank.html"></a>
+        <div class="info">
+          <h3 class="title">Powerbank Aukey 20000mAh 100W</h3>
+          <p class="meta">USB‑C PD 100W</p>
+          <div class="price">$1,799</div>
+          <div class="actions">
+            <button class="btn add-to-cart">Agregar</button>
+            <a class="btn ghost" href="product-powerbank.html">Ver detalle</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-sku="FUN-MAG" data-name="Funda MagSafe Transparente" data-price="349" data-img="[picsum.photos](https://picsum.photos/seed/magsafe/640/480)">
+        <button class="card-wish" aria-label="Añadir a favoritos">♡</button>
+        <button class="card-compare" aria-label="Comparar">⇄</button>
+        <div class="thumb"></div>
+        <div class="info">
+          <h3 class="title">Funda MagSafe Transparente</h3>
+          <p class="meta">Protección 3m caídas</p>
+          <div class="price">$349</div>
+          <div class="actions"><button class="btn add-to-cart">Agregar</button></div>
+        </div>
+      </article>
+
+      <article class="card" data-sku="SPK-RGB" data-name="Bocina Mini RGB" data-price="499" data-img="[picsum.photos](https://picsum.photos/seed/speaker/640/480)">
+        <button class="card-wish" aria-label="Añadir a favoritos">♡</button>
+        <button class="card-compare" aria-label="Comparar">⇄</button>
+        <div class="thumb"></div>
+        <div class="info">
+          <h3 class="title">Bocina Mini RGB</h3>
+          <p class="meta">8h batería</p>
+          <div class="price">$499</div>
+          <div class="actions"><button class="btn add-to-cart">Agregar</button></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- BANNER INTERMEDIO -->
+  <section class="wrap banner-mid">
+    <div class="banner-copy">
+      <h3>Estilo que protege</h3>
+      <p>Combina funda, correa y accesorios.</p>
+      <a class="btn" href="#top">Ver colección</a>
+    </div>
+  </section>
+
+  <!-- TOP VENTAS -->
+  <section id="top" class="wrap section">
+    <div class="section-head">
+      <h2>Top ventas</h2>
+      <div class="arrows">
+        <button class="icon-btn" data-scroll="#sliderTop" data-dir="-1">‹</button>
+        <button class="icon-btn" data-scroll="#sliderTop" data-dir="1">›</button>
+      </div>
+    </div>
+
+    <div class="slider" id="sliderTop">
+      <article class="card" data-sku="CAB-USB" data-name="Cable USB‑C trenzado 1.5m" data-price="189" data-img="[picsum.photos](https://picsum.photos/seed/cable/640/480)">
+        <button class="card-wish" aria-label="Añadir a favoritos">♡</button>
+        <button class="card-compare" aria-label="Comparar">⇄</button>
+        <div class="thumb"></div>
+        <div class="info">
+          <h3 class="title">Cable USB‑C trenzado 1.5m</h3>
+          <p class="meta">Carga rápida 60W</p>
+          <div class="price">$189</div>
+          <div class="actions"><button class="btn add-to-cart">Agregar</button></div>
+        </div>
+      </article>
+
+      <article class="card" data-sku="WAT-STR" data-name="Correa Milanesa Watch" data-price="299" data-img="[picsum.photos](https://picsum.photos/seed/strap/640/480)">
+        <button class="card-wish" aria-label="Añadir a favoritos">♡</button>
+        <button class="card-compare" aria-label="Comparar">⇄</button>
+        <div class="thumb"></div>
+        <div class="info">
+          <h3 class="title">Correa Milanesa Watch</h3>
+          <p class="meta">Acero inoxidable</p>
+          <div class="price">$299</div>
+          <div class="actions"><button class="btn add-to-cart">Agregar</button></div>
+        </div>
+      </article>
+
+      <article class="card" data-sku="CHG-20W" data-name="Cargador Fast‑Charge 20W" data-price="259" data-img="[picsum.photos](https://picsum.photos/seed/charger/640/480)">
+        <button class="card-wish" aria-label="Añadir a favoritos">♡</button>
+        <button class="card-compare" aria-label="Comparar">⇄</button>
+        <div class="thumb"></div>
+        <div class="info">
+          <h3 class="title">Cargador Fast‑Charge 20W</h3>
+          <p class="meta">USB‑C + cable</p>
+          <div class="price">$259</div>
+          <div class="actions"><button class="btn add-to-cart">Agregar</button></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- SLIDER RECOMENDADOS (rail infinito) -->
+  <section id="recomendados" class="wrap section">
+    <div class="section-head">
+      <h2>Recomendados para ti</h2>
+      <div class="arrows">
+        <button class="icon-btn" id="recPrev" aria-label="Anterior">‹</button>
+        <button class="icon-btn" id="recNext" aria-label="Siguiente">›</button>
+      </div>
+    </div>
+
+    <div class="rail" id="recRail">
+      <article class="p-card" data-sku="FUN-PASTEL" data-name="Funda Pastel Soft" data-price="229" data-img="[picsum.photos](https://picsum.photos/seed/pastel/480/360)">
+        <div class="p-thumb"></div>
+        <div class="p-info">
+          <h3>Funda Pastel Soft</h3>
+          <span class="p-price">$229</span>
+          <button class="btn add-to-cart">Agregar</button>
+        </div>
+      </article>
+
+      <article class="p-card" data-sku="CAB-MFI" data-name="Cable Certificado MFi" data-price="279" data-img="[picsum.photos](https://picsum.photos/seed/mfi/480/360)">
+        <div class="p-thumb"></div>
+        <div class="p-info">
+          <h3>Cable Certificado MFi</h3>
+          <span class="p-price">$279</span>
+          <button class="btn add-to-cart">Agregar</button>
+        </div>
+      </article>
+
+      <article class="p-card" data-sku="AUR-TWS" data-name="Auriculares TWS Pro" data-price="699" data-img="[picsum.photos](https://picsum.photos/seed/tws/480/360)">
+        <div class="p-thumb"></div>
+        <div class="p-info">
+          <h3>Auriculares TWS Pro</h3>
+          <span class="p-price">$699</span>
+          <button class="btn add-to-cart">Agregar</button>
+        </div>
+      </article>
+
+      <article class="p-card" data-sku="SWT-COR" data-name="Correa Acero Watch" data-price="299" data-img="[picsum.photos](https://picsum.photos/seed/correa/480/360)">
+        <div class="p-thumb"></div>
+        <div class="p-info">
+          <h3>Correa Acero Watch</h3>
+          <span class="p-price">$299</span>
+          <button class="btn add-to-cart">Agregar</button>
+        </div>
+      </article>
+
+      <article class="p-card" data-sku="MIC-GLS" data-name="Mica Vidrio 9H" data-price="149" data-img="[picsum.photos](https://picsum.photos/seed/mica9h/480/360)">
+        <div class="p-thumb"></div>
+        <div class="p-info">
+          <h3>Mica Vidrio 9H</h3>
+          <span class="p-price">$149</span>
+          <button class="btn add-to-cart">Agregar</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- MODAL COMPARAR -->
+  <div id="compareModal" class="modal" aria-hidden="true" role="dialog" aria-label="Comparar productos">
+    <div class="modal-content">
+      <button class="icon-btn modal-close" id="compareClose" aria-label="Cerrar">✕</button>
+      <h3>Comparar productos</h3>
+      <div id="compareList" class="compare-list"></div>
+      <button id="compareClear" class="btn ghost">Limpiar</button>
+    </div>
+  </div>
+
+  <!-- FOOTER NUEVO CON COLOR PROPIO -->
+  <footer class="neo-footer v2">
+    <div class="f-wrap">
+      <div class="f-brand">
+        <div class="f-logo">NS</div>
+        <div>
+          <strong>Neo Store</strong>
+          <p>Tech con estilo: fundas, micas, audio, carga y más. Envíos a todo México.</p>
+        </div>
+      </div>
+
+      <div class="f-cols">
+        <div class="f-col">
+          <h4>Ayuda</h4>
+          <ul>
+            <li><a href="#envios">Envíos y devoluciones</a></li>
+            <li><a href="#garantia">Garantía</a></li>
+            <li><a href="#faq">Preguntas frecuentes</a></li>
+            <li><button class="link cart-toggle">Ver carrito</button></li>
+          </ul>
+        </div>
+
+        <div class="f-col">
+          <h4>Categorías</h4>
+          <ul>
+            <li><a href="#fundas">Fundas & Micas</a></li>
+            <li><a href="#carga">Cables y Carga</a></li>
+            <li><a href="#audio">Audio</a></li>
+            <li><a href="#watch">Smartwatch</a></li>
+          </ul>
+        </div>
+
+        <div class="f-col">
+          <h4>Boletín</h4>
+          <form id="nlForm" class="f-news" onsubmit="return false;">
+            <input id="nlEmail" type="email" placeholder="Tu correo" required />
+            <button class="btn b-contrast">Suscribirme</button>
+          </form>
+          <small id="nlMsg" class="f-msg">Nuevos lanzamientos y promos, 1–2 veces al mes.</small>
+
+          <div class="f-social">
+            <a href="#" aria-label="Facebook">ⓕ</a>
+            <a href="#" aria-label="Instagram">⌁</a>
+            <a href="#" aria-label="TikTok">♪</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="f-bottom">
+      <div class="payments">
+        <span>Visa</span><span>Mastercard</span><span>OXXO</span><span>Transferencia</span>
+      </div>
+      <div class="legal">
+        <a href="#terminos">Términos</a> · <a href="#privacidad">Privacidad</a> · <a href="#cookies">Cookies</a>
+      </div>
+      <small>© Neo Store</small>
+    </div>
+  </footer>
+
+  <!-- CARRITO LATERAL ESTILO RETAIL -->
+  <aside id="cartPanel" class="cart-panel cart-retail" aria-hidden="true">
+    <div class="cart-hdr">
+      <h3>Carrito</h3>
+      <button id="cartClose" class="icon-btn" aria-label="Cerrar">✕</button>
+    </div>
+
+    <div id="cartBody" class="cart-body">
+      <div id="cartItems" class="cart-items"></div>
+    </div>
+
+    <div class="cart-summary">
+      <div class="ship-promo">
+        <div id="shipMsg" class="ship-msg">Te faltan $201 para Envío Gratis</div>
+        <div class="ship-bar"><div id="shipFill" class="ship-fill" style="width:0%"></div></div>
+      </div>
+
+      <div class="sum-row">
+        <span>Subtotal</span>
+        <strong id="sumSubtotal">$0</strong>
+      </div>
+      <div class="sum-row">
+        <span>Total</span>
+        <strong id="sumTotal" class="sum-total">$0</strong>
+      </div>
+
+      <div class="sum-actions">
+        <a id="btnViewCart" class="btn ghost" href="#cart">VER CARRITO</a>
+        <button id="btnCheckout" class="btn pay">IR A PAGAR</button>
+      </div>
+    </div>
+  </aside>
+  <div id="cartBackdrop" class="backdrop" tabindex="-1" aria-hidden="true"></div>
+
+  <!-- FAB subir -->
+  <a href="#home" class="fab" id="fabUp" aria-label="Ir arriba">↑</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
